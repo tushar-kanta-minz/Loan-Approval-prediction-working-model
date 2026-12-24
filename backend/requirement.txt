@@ -1,0 +1,22 @@
+
+# FastAPI backend
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+
+# Data processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+xgboost
+joblib
+
+# Scheduled model retraining
+APScheduler>=3.10,<4
+
+# Data validation
+pydantic

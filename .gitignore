@@ -1,0 +1,120 @@
+
+# ==========================================
+# NEXT.JS / NODE.JS
+# ==========================================
+
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+/.next/
+/out/
+/build
+/vercel
+
+# ==========================================
+# PYTHON / FASTAPI
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Python testing and linting
+.pytest_cache/
+.coverage
+coverage/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ==========================================
+# MACHINE LEARNING / DATASETS
+# ==========================================
+
+# Dataset files
+backend/data/*.csv
+backend/data/*.xlsx
+backend/data/*.parquet
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model temporary files
+*.tmp
+
+# ==========================================
+# DATABASE
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Allow example environment files
+!.env.example
+!backend/.env.example
+
+# ==========================================
+# LOGS / DEBUG
+# ==========================================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==========================================
+# TYPESCRIPT
+# ==========================================
+
+*.tsbuildinfo
+next-env.d.ts
+
+# ==========================================
+# SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+*.pem
+
+# ==========================================
+# IDE
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# VERCEL
+# ==========================================
+
+.vercel/
