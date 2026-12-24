@@ -38,10 +38,11 @@ app = FastAPI(
 )
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000",],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+    
 )
 Model_PATH = (Path(__file__).resolve().parent.parent/"models"/"loan_model.joblib")
 
